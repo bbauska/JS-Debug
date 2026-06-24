@@ -1,7 +1,4 @@
-# JS-Debug
-10 or more ways of debugging JavaScript.
-
-# Ten JavaScript Debugging Strategies
+# 11+ JavaScript Debugging Strategies
 
   - Debugging with the Console, breakpoints, and other dev power tools
   - Writing code to make it easier to debug
@@ -19,6 +16,11 @@ exterminate them as quickly as you can. This chapter
 provides you with ten debugging strategies that can
 help.
 
+### Modern JavaScript development relies on three main types of debuggers: 
+  ^ browser-integrated developer tools, 
+  ^ IDE/editor extensions, and 
+  ^ the native code statement.
+
 ## Get Thee to Your Dev Tools
 All web page debugging begins with a visit to your web
 browser development tools. In every browser, the
@@ -26,7 +28,7 @@ quickest way to open the dev tools is to right-click a page
 element and then click Inspect. You can also press
 Ctrl+Shift+I (Windows) or Option⌘ +I (macOS).
 
-## The Console Is Your Best Debugging Friend
+##The Console Is Your Best Debugging Friend
 In your code, you can see the current value of a variable
 or object property by outputting that value to the dev
 tools Console tab:
